@@ -1,0 +1,14 @@
+D:\xxxxxx\Assignments\C# Basics task_05\C# Basics task_05\bin\Debug\net7.0\C# Basics task_05.exe
+D:\xxxxxx\Assignments\C# Basics task_05\C# Basics task_05\bin\Debug\net7.0\C# Basics task_05.deps.json
+D:\xxxxxx\Assignments\C# Basics task_05\C# Basics task_05\bin\Debug\net7.0\C# Basics task_05.runtimeconfig.json
+D:\xxxxxx\Assignments\C# Basics task_05\C# Basics task_05\bin\Debug\net7.0\C# Basics task_05.dll
+D:\xxxxxx\Assignments\C# Basics task_05\C# Basics task_05\bin\Debug\net7.0\C# Basics task_05.pdb
+D:\xxxxxx\Assignments\C# Basics task_05\C# Basics task_05\obj\Debug\net7.0\C# Basics task_05.GeneratedMSBuildEditorConfig.editorconfig
+D:\xxxxxx\Assignments\C# Basics task_05\C# Basics task_05\obj\Debug\net7.0\C# Basics task_05.AssemblyInfoInputs.cache
+D:\xxxxxx\Assignments\C# Basics task_05\C# Basics task_05\obj\Debug\net7.0\C# Basics task_05.AssemblyInfo.cs
+D:\xxxxxx\Assignments\C# Basics task_05\C# Basics task_05\obj\Debug\net7.0\C# Basics task_05.csproj.CoreCompileInputs.cache
+D:\xxxxxx\Assignments\C# Basics task_05\C# Basics task_05\obj\Debug\net7.0\C# Basics task_05.dll
+D:\xxxxxx\Assignments\C# Basics task_05\C# Basics task_05\obj\Debug\net7.0\refint\C# Basics task_05.dll
+D:\xxxxxx\Assignments\C# Basics task_05\C# Basics task_05\obj\Debug\net7.0\C# Basics task_05.pdb
+D:\xxxxxx\Assignments\C# Basics task_05\C# Basics task_05\obj\Debug\net7.0\C# Basics task_05.genruntimeconfig.cache
+D:\xxxxxx\Assignments\C# Basics task_05\C# Basics task_05\obj\Debug\net7.0\ref\C# Basics task_05.dll
